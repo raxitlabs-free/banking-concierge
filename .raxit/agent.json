@@ -1,0 +1,9 @@
+{
+  "agents": [
+    {
+      "agent_id": "agt_5Y73MYA66NDZBAVVCQWJWY0QW8",
+      "entry_point": "src/concierge/graph.py"
+    }
+  ],
+  "version": 1
+}
